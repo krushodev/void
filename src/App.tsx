@@ -213,7 +213,7 @@ const App: React.FC = () => {
                 transition={{ duration: 0.8 }}
                 className="aspect-[3/4] overflow-hidden bg-[#E5E5E5] relative z-10"
               >
-                <img src="/src/assets/images/image7.png" className="object-cover w-full h-full hover:scale-105 transition-transform duration-1000 ease-out" alt="Void Concept" />
+                <img src="/images/image7.png" className="object-cover w-full h-full hover:scale-105 transition-transform duration-1000 ease-out" alt="Void Concept" />
                 {/* Decorative elements */}
                 <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-[#3A2A1F] -z-10" />
                 <div className="absolute top-6 left-6 w-full h-full border border-[#3A2A1F] pointer-events-none mix-blend-multiply opacity-20" />

@@ -7,7 +7,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Outerwear',
     price: '$140.00',
     day: 'NEW',
-    image: '/src/assets/images/image1.png',
+    image: '/images/image1.png',
     description: 'Constructed from 480gsm heavyweight cotton. Featuring a dropped shoulder silhouette and a cropped hem for the signature Void fit. Garment dyed in deep earth tones.'
   },
   {
@@ -16,7 +16,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Bottoms',
     price: '$120.00',
     day: 'BESTSELLER',
-    image: '/src/assets/images/image2.png',
+    image: '/images/image2.png',
     description: 'Japanese cotton twill with functional 3D cargo pockets. Wide leg cut with adjustable hem drawstrings to alter the silhouette from wide to tapered.'
   },
   {
@@ -25,7 +25,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Tops',
     price: '$65.00',
     day: 'ESSENTIAL',
-    image: '/src/assets/images/image3.png',
+    image: '/images/image3.png',
     description: 'The foundation of the wardrobe. High mock neck collar with an ultra-wide body drape. Made from organic Pima cotton for breathability and structure.'
   },
   {
@@ -34,7 +34,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Outerwear',
     price: '$280.00',
     day: 'LUXURY',
-    image: '/src/assets/images/image4.png',
+    image: '/images/image4.png',
     description: 'Water-resistant cotton blend with removable lining. Double-breasted closure with signature Void hardware. Oversized collar and belt for versatile styling.'
   },
   {
@@ -43,7 +43,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Bottoms',
     price: '$160.00',
     day: 'NEW',
-    image: '/src/assets/images/image5.png',
+    image: '/images/image5.png',
     description: '14oz Japanese selvedge denim with articulated knees. Tool pockets and hammer loop for functional utility. Tapered leg with single cuff break.'
   },
   {
@@ -52,7 +52,7 @@ export const PRODUCT_CATALOG: Product[] = [
     category: 'Tops',
     price: '$45.00',
     day: 'ESSENTIAL',
-    image: '/src/assets/images/image6.png',
+    image: '/images/image6.png',
     description: 'Heavyweight cotton rib with vertical stretch. Extended armholes and deep neckline for layering. Pre-shrunk for consistent fit.'
   }
 ];
